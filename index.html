@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest - Connexion</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <script src="langue.js" defer></script>
+    <script src="theme.js" defer></script>
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Sélecteur de langue -->
+    <select id="selectLangue" class="select-langue">
+        <option value="fr">🇫🇷 Français</option>
+        <option value="en">🇬🇧 English</option>
+        <option value="es">🇪🇸 Español</option>
+        <option value="ar">🇲🇦 العربية</option>
+    </select>
+
+    <div class="banniere">
+
+        <img src="c:\Users\ADMIN\Downloads\BookNest Library Banner (1).png"
+             alt="BookNest Library"
+             class="banner-image">
+
+        <div class="connexion">
+
+            <h2 data-texte="connexion">Connexion</h2>
+
+            <p data-texte="bienvenue">
+                Bienvenue dans votre espace bibliothèque
+            </p>
+
+            <!-- Bouton mode sombre -->
+            <button type="button" id="darkMode" class="btn">
+                🌙 Mode sombre
+            </button>
+            
+
+            <!-- Formulaire de connexion -->
+            <form action="dashboard.html" method="get" id="loginForm">
+
+                <label for="nomUtilisateur"
+                       data-texte="nomUtilisateur">
+                    Nom d'utilisateur
+                </label>
+
+                <input type="text"
+                       id="nomUtilisateur"
+                       data-placeholder="placeholderNom"
+                       placeholder="Entrez votre nom"
+                       required>
+
+                <label for="motDePasse"
+                       data-texte="motDePasse">
+                    Mot de passe
+                </label>
+
+                <input type="password"
+                       id="motDePasse"
+                       data-placeholder="placeholderMdp"
+                       placeholder="Entrez votre mot de passe"
+                       required>
+
+                <button type="submit"
+                        class="btn"
+                        data-texte="connecter">
+                    Se connecter
+                </button>
+
+            </form>
+            
+
+
+            <!-- Accès sans connexion -->
+            <button type="button"
+                    id="visiteur"
+                    class="btn">
+                Entrer sans connexion
+            </button><br>
+
+
+            <!-- Lien inscription -->
+            <p class="inscription-link">
+
+                <span data-texte="pasCompte">
+                    Vous n'avez pas de compte ?
+                </span>
+
+                <a href="inscription.html"
+                   data-texte="inscrire">
+                    S'inscrire
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

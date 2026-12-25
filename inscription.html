@@ -1,0 +1,96 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest - Inscription</title>
+
+    <link rel="stylesheet" href="inscriptions.css">
+
+    <script src="langue.js" defer></script>
+    <script src="inscription.js" defer></script>
+    <script src="theme.js" defer></script>
+</head>
+
+<body>
+
+    <div class="banniere">
+
+        <img src="c:\Users\ADMIN\Downloads\BookNest Library Banner (1).png"
+             alt="BookNest Library"
+             class="banner-image">
+
+
+        <!-- Sélecteur de langue -->
+        <select id="selectLangue" class="select-langue">
+            <option value="fr">🇫🇷 Français</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="es">🇪🇸 Español</option>
+            <option value="ar">🇸🇦 العربية</option>
+        </select>
+
+        <div class="inscription">
+
+            <h2 data-texte="inscription">Inscription</h2>
+
+            <p data-texte="creezCompte">Créez votre compte BookNest</p>
+
+            <form action="dashboard.html" method="get" id="forminscription">
+
+                <label for="nom" data-texte="nom">Nom</label>
+                <input type="text" id="nom"
+                       placeholder="Entrez votre nom"
+                       data-placeholder="placeholderNomInscription"
+                       required>
+
+                <label for="prenom" data-texte="prenom">Prénom</label>
+                <input type="text" id="prenom"
+                       placeholder="Entrez votre prénom"
+                       data-placeholder="placeholderPrenom"
+                       required>
+
+                <label for="email" data-texte="email">Email</label>
+                <input type="email" id="email"
+                       placeholder="Entrez votre email"
+                       data-placeholder="placeholderEmailInscription"
+                       required>
+
+                <label for="telephone" data-texte="telephone">Téléphone</label>
+                <input type="tel" id="telephone"
+                       placeholder="Entrez votre téléphone"
+                       data-placeholder="placeholderTelephone"
+                       required>
+
+                <label for="adresse" data-texte="adresse">Adresse</label>
+                <input type="text" id="adresse"
+                       placeholder="Entrez votre adresse"
+                       data-placeholder="placeholderAdresse"
+                       required>
+
+                <label for="motDePasse" data-texte="motDePasse">Mot de passe</label>
+                <input type="password" id="motDePasse"
+                       placeholder="Créez un mot de passe"
+                       data-placeholder="placeholderCreerMdp"
+                       required>
+
+                <button type="submit" class="btn" data-texte="valider">
+                    Valider
+                </button>
+
+            </form>
+
+            <p class="login-link">
+                <span data-texte="dejaCompte">Vous avez déjà un compte ?</span>
+                <a href="index.html" data-texte="seConnecter">Se connecter</a>
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

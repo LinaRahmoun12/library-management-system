@@ -1,0 +1,263 @@
+
+
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest - Livres</title>
+
+    <link rel="stylesheet" href="livres.css">
+
+    <script src="langue.js" defer></script>
+    <script src="livres.js" defer></script>
+    <script src="theme.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Sélecteur de langue -->
+    <select id="selectLangue" class="select-langue">
+        <option value="fr">🇫🇷 Français</option>
+        <option value="en">🇬🇧 English</option>
+        <option value="es">🇪🇸 Español</option>
+        <option value="ar">🇲🇦 العربية</option>
+    </select>
+
+    <!-- Menu latéral -->
+    <aside class="sidebar">
+
+        <h2>▤ BookNest</h2>
+
+        <nav>
+            <a href="dashboard.html" data-texte="dashboard">Dashboard</a>
+            <a href="categories.html" data-texte="categories">Catégories</a>
+            <a href="adherents.html" data-texte="adherents">Adhérents</a>
+            <a href="livres.html" data-texte="livres">Livres</a>
+            <a href="auteurs.html" data-texte="auteurs">Auteurs</a>
+            <a href="emprunts.html" data-texte="emprunts">Emprunts</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" data-texte="deconnexion">Déconnexion</a>
+        </div>
+
+    </aside>
+
+    <!-- Contenu principal -->
+    <main class="main-content">
+
+        <!-- En-tête -->
+        <header>
+
+            <div>
+                <h1 data-texte="gestionLivres">
+                    Gestion des livres
+                </h1>
+
+                <p data-texte="descriptionLivres">
+                    Gérez et organisez le catalogue de votre bibliothèque.
+                </p>
+            </div>
+
+            <div class="admin" data-texte="administrateur">
+                Administrateur
+            </div>
+
+        </header>
+
+        <!-- Formulaire d'ajout -->
+        <section class="panel">
+
+            <h2 data-texte="ajouterLivre">
+                Ajouter un livre
+            </h2>
+
+            <form id="livreForm">
+
+                <div class="form-grid">
+
+                    <!-- Titre -->
+                    <div class="form-group">
+
+                        <label for="titre" data-texte="titreLivre">
+                            Titre du livre
+                        </label>
+
+                        <input
+                            type="text"
+                            id="titre"
+                            data-placeholder="titre"
+                            placeholder="Titre"
+                            required>
+
+                    </div>
+
+                    <!-- Auteur -->
+                    <div class="form-group">
+
+                        <label for="auteurLivre" data-texte="auteur">
+                            Auteur
+                        </label>
+
+                        <input
+                            type="text"
+                            id="auteurLivre"
+                            placeholder="Nom de l'auteur"
+                            required>
+
+                    </div>
+
+                    <!-- Catégorie -->
+                    <div class="form-group">
+
+                        <label for="categorieLivre" data-texte="categorie">
+                            Catégorie
+                        </label>
+
+                        <select id="categorieLivre" required>
+
+                            <option value="" data-texte="choisirCategorie">
+                                Choisir une catégorie
+                            </option>
+
+                            <option value="Roman">Roman</option>
+
+                            <option value="Science-fiction">
+                                Science-fiction
+                            </option>
+
+                            <option value="Histoire">Histoire</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Année -->
+                    <div class="form-group">
+
+                        <label for="annee" data-texte="anneePublication">
+                            Année de publication
+                        </label>
+
+                        <input
+                            type="number"
+                            id="annee"
+                            data-placeholder="exempleAnnee"
+                            placeholder="Ex : 2020">
+
+                    </div>
+
+                    <!-- ISBN -->
+                    <div class="form-group">
+
+                        <label for="isbn" data-texte="isbn">
+                            ISBN
+                        </label>
+
+                        <input
+                            type="text"
+                            id="isbn"
+                            data-placeholder="numeroIsbn"
+                            placeholder="Numéro ISBN">
+
+                    </div>
+
+                    <!-- Disponibilité -->
+                    <div class="form-group">
+
+                        <label for="disponibilite" data-texte="disponibilite">
+                            Disponibilité
+                        </label>
+
+                        <select id="disponibilite" required>
+
+                            <option value="Disponible" data-texte="disponible">
+                                Disponible
+                            </option>
+
+                            <option value="Emprunté" data-texte="emprunte">
+                                Emprunté
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <!-- Boutons -->
+                <div class="form-buttons">
+
+                    <button type="submit" class="btn">
+                        <span data-texte="ajouterLivre">
+                            Ajouter un livre
+                        </span>
+                    </button>
+
+                    <button type="reset" class="btn">
+                        <span data-texte="effacer">
+                            Effacer
+                        </span>
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Liste des livres -->
+        <section class="panel">
+
+            <h2 data-texte="listeLivres">
+                Liste des livres
+            </h2>
+
+            <!-- Recherche -->
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="rechercheLivre"
+                    data-placeholder="rechercherLivre"
+                    placeholder="Rechercher un livre...">
+
+            </div>
+
+            <!-- Tableau des livres -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th data-texte="titreLivre">Titre du livre</th>
+                            <th data-texte="auteur">Auteur</th>
+                            <th data-texte="categorie">Catégorie</th>
+                            <th data-texte="annee">Année</th>
+                            <th data-texte="isbn">ISBN</th>
+                            <th data-texte="disponibilite">Disponibilité</th>
+                            <th data-texte="actions">Actions</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="listeLivresTableau">
+                        <!-- Les livres seront affichés ici avec JavaScript -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
